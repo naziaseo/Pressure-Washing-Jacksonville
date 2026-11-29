@@ -154,8 +154,8 @@
       @media(max-width:820px){.rd-section{padding:64px 0}.rd-stat-strip{grid-template-columns:repeat(2,1fr)}.rd-method-grid{grid-template-columns:1fr}.rd-facts{grid-template-columns:1fr}}
       @media(max-width:620px){.rd-hero-card{padding:38px 24px}.rd-photo-row{grid-template-columns:1fr}.rd-photo-row img{height:200px}.rd-grid-4{grid-template-columns:1fr}.rd-process{grid-template-columns:1fr}.rd-areas{grid-template-columns:1fr}.rd-cream{padding:36px 22px}.rd-stat-strip{grid-template-columns:1fr}}
     </style>
-    <link rel="preload" href="styles.css?v=20261129-nav-menus" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link rel="stylesheet" href="styles.css?v=20261129-nav-menus" /></noscript>
+    <link rel="preload" href="styles.css?v=20261129-nav-v3" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="styles.css?v=20261129-nav-v3" /></noscript>
   </head>
 <body>
 <header class="site-header">
@@ -228,20 +228,20 @@
           
           <details class="nav-dropdown" name="primary-navigation">
             <summary>Service Areas</summary>
-            <div class="nav-dropdown-menu" aria-label="Service Areas">
+            <div class="nav-dropdown-menu nav-menu-areas" aria-label="Service Areas">
               <a href="service-areas.html">All Service Areas</a>
-          <details class="nav-dropdown" name="service-areas-sub">
+          <details class="nav-dropdown nav-sub" name="service-areas-sub">
             <summary style="display:block;padding:12px 10px 4px;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#0d2f46;opacity:.65">Jacksonville Beaches</summary>
-            <div class="nav-submenu" style="display:grid;gap:2px;padding-left:14px">
+            <div class="nav-submenu">
               <a href="pressure-washing-jacksonville-beach.html">Jacksonville Beach</a>
               <a href="pressure-washing-atlantic-beach.html">Atlantic Beach</a>
               <a href="service-areas.html#beaches-ponte-vedra">Neptune Beach</a>
               <a href="service-areas.html#beaches-ponte-vedra">Ponte Vedra</a>
             </div>
           </details>
-          <details class="nav-dropdown" name="service-areas-sub">
+          <details class="nav-dropdown nav-sub" name="service-areas-sub">
             <summary style="display:block;padding:12px 10px 4px;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#0d2f46;opacity:.65">St. Johns &amp; Southside</summary>
-            <div class="nav-submenu" style="display:grid;gap:2px;padding-left:14px">
+            <div class="nav-submenu">
               <a href="pressure-washing-st-johns.html">St. Johns</a>
               <a href="pressure-washing-nocatee.html">Nocatee</a>
               <a href="service-areas.html#st-johns-fruit-cove">Fruit Cove</a>
@@ -249,9 +249,9 @@
               <a href="service-areas.html#southside-baymeadows">Southside &amp; Baymeadows</a>
             </div>
           </details>
-          <details class="nav-dropdown" name="service-areas-sub">
+          <details class="nav-dropdown nav-sub" name="service-areas-sub">
             <summary style="display:block;padding:12px 10px 4px;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#0d2f46;opacity:.65">Central Jacksonville</summary>
-            <div class="nav-submenu" style="display:grid;gap:2px;padding-left:14px">
+            <div class="nav-submenu">
               <a href="service-areas.html#jacksonville">Jacksonville</a>
               <a href="service-areas.html#jacksonville">San Marco</a>
               <a href="service-areas.html#riverside-avondale">Riverside &amp; Avondale</a>
@@ -261,10 +261,17 @@
               <a href="pressure-washing-orange-park.html">Orange Park</a>
             </div>
           </details>
-          <a href="./#about">About Us</a>
+          
+          <details class="nav-dropdown" name="primary-navigation">
+            <summary>About Us</summary>
+            <div class="nav-dropdown-menu" aria-label="About Us">
+              <a href="./#about">About Us</a>
+              <a href="./#faq">FAQs</a>
+              <a href="blog/index.html">Blog</a>
+              <a href="quote.html">Get a Quote</a>
+            </div>
+          </details>
           <a href="./#contact">Contact</a>
-          <a href="quote.html">Get a Quote</a>
-          <a href="privacy-policy.html">Privacy Policy</a>
         </nav>
 
         <a href="tel:+18773675979" class="phone-cta">Call 877-367-5979</a>
