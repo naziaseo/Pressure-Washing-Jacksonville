@@ -728,20 +728,154 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Paver cleaning and sealing in Jacksonville, FL for suitable driveways, patios, walkways, and pool decks.",
-      "url": "https://flpressurewashingjacksonville.com/paver-cleaning-sealing.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Paver cleaning and sealing in Jacksonville, FL for suitable driveways, patios, walkways, and pool decks.",
+          "url": "https://flpressurewashingjacksonville.com/paver-cleaning-sealing.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/paver-cleaning-sealing.html#service",
+          "name": "Paver Cleaning & Sealing Jacksonville, FL",
+          "serviceType": "Paver Cleaning & Sealing",
+          "description": "Paver cleaning and sealing in Jacksonville, FL for suitable driveways, patios, walkways, and pool decks — careful surface and joint cleaning.",
+          "url": "https://flpressurewashingjacksonville.com/paver-cleaning-sealing.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/paver-cleaning-sealing.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is paver cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paver cleaning removes visible dirt, grime, algae, mildew, pollen, organic debris, and other buildup from suitable paver surfaces."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean paver driveways?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, suitable paver driveways can be cleaned according to their material, condition, and type of buildup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean paver patios?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, suitable paver patios can be cleaned to address visible dirt, algae, mildew, pollen, and organic buildup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean paver joints?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paver joints can be cleaned, but joint sand condition should be considered because excessive pressure can disturb it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will paver cleaning remove weeds?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning can address visible organic growth in joints, but recurring weeds may require additional maintenance or treatment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is paver sealing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paver sealing applies an appropriate sealer to prepared paver surfaces. The sealer depends on material, condition, location, and intended result."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do pavers need to be cleaned before sealing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Pavers should be properly cleaned and prepared so visible dirt, organic buildup, and other concerns are addressed first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should pavers be sealed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There is no universal schedule. Exposure, traffic, material, existing sealer, weather, and maintenance can affect resealing timing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you seal pavers immediately after cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sealing requires appropriate preparation and drying conditions. Pavers should be sufficiently clean and dry first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can damaged or loose pavers be repaired during cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning and repair are separate services. Damaged or loose pavers can be identified, but cleaning does not correct structural problems."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will paver cleaning remove every stain?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No cleaning method can guarantee removal of every stain. Results depend on the type, age, depth, and condition of the stain."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer paver sealing near me in Jacksonville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We clean and seal pavers across Jacksonville, FL — driveways, patios, walkways and pool decks. Request a quote and tell us which paver areas you want cleaned and sealed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

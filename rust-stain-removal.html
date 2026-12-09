@@ -555,20 +555,114 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional rust &amp; stain removal in Jacksonville, FL for homes and businesses.",
-      "url": "https://flpressurewashingjacksonville.com/rust-stain-removal.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional rust &amp; stain removal in Jacksonville, FL for homes and businesses.",
+          "url": "https://flpressurewashingjacksonville.com/rust-stain-removal.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/rust-stain-removal.html#service",
+          "name": "Rust & Stain Removal Jacksonville, FL",
+          "serviceType": "Rust & Stain Removal",
+          "description": "Professional rust & stain removal in Jacksonville, FL for homes and businesses.",
+          "url": "https://flpressurewashingjacksonville.com/rust-stain-removal.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/rust-stain-removal.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you remove all rust stains?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not always. Some stains lighten a lot, and some deep or old stains may only fade. We will tell you what to expect first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What surfaces can you treat?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Suitable concrete, pavers, and other hard outdoor surfaces. We check the surface and stain first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you use chemicals?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We use a cleaning treatment that fits the stain and surface. Tell us about nearby plants, pets, and water features before we start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does stain removal take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the size and type of stain. Some stains need more than one treatment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily, based on access. Tell us where the stains are and how to reach them."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will the rust stain come back?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can, if the cause is still there — for example, if the sprinkler still sprays the same spot every morning. We will tell you the cause and what to expect."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you treat old oil stains on pavers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Old oil stains can be treated, but they may only fade. We check the stain and the surface first and tell you what to expect."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

@@ -750,20 +750,138 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional roof cleaning and soft washing in Jacksonville, FL for asphalt shingles and suitable roof surfaces.",
-      "url": "https://flpressurewashingjacksonville.com/roof-soft-washing.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional roof cleaning and soft washing in Jacksonville, FL for asphalt shingles and suitable roof surfaces.",
+          "url": "https://flpressurewashingjacksonville.com/roof-soft-washing.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/roof-soft-washing.html#service",
+          "name": "Roof Cleaning & Soft Washing Jacksonville, FL",
+          "serviceType": "Roof Cleaning & Soft Washing",
+          "description": "Professional roof cleaning and soft washing in Jacksonville, FL for asphalt shingles and suitable roof surfaces — no high pressure on roofs.",
+          "url": "https://flpressurewashingjacksonville.com/roof-soft-washing.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/roof-soft-washing.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is soft washing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Soft washing uses lower water pressure together with an appropriate cleaning treatment. It is considered for surfaces where high pressure may be unnecessary or unsuitable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is soft washing better than pressure washing for a roof?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There is no single method for every roof. The right approach depends on roofing material, condition, buildup, and other property factors."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can roof cleaning remove algae?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Roof cleaning can address visible algae and related organic buildup on suitable roofing surfaces. Results vary with the amount and condition of buildup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you pressure wash a shingle roof?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A shingle roof should be assessed before cleaning. A controlled lower-pressure approach may be more appropriate than high-pressure cleaning."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should a roof be cleaned?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There is no universal schedule. Moisture, shade, surrounding trees, roof condition, and visible buildup can affect when cleaning may be needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can roof cleaning damage shingles?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Improper methods or excessive pressure can potentially damage roofing materials. The roof’s condition and material should be evaluated first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does roof cleaning take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Time varies based on roof size, slope, accessibility, amount of buildup, and cleaning method."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home during roof cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily, depending on property and access arrangements. Access requirements can be discussed before service begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will roof cleaning void my shingle warranty?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Roof cleaning is a maintenance step, not a repair. Check your shingle manufacturer’s care guidance for your roof."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will roof cleaning damage my plants or lawn?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning solutions can burn grass and plants if they sit on foliage or pool on the lawn — so we pre-wet plants, cover delicate ones, control runoff, and rinse during and after the job. Read how we protect your lawn and plants for the full routine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

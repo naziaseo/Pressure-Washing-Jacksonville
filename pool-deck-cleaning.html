@@ -559,20 +559,114 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional pool deck cleaning in Jacksonville, FL for concrete, pavers, tile, coping, and walkways around pools.",
-      "url": "https://flpressurewashingjacksonville.com/pool-deck-cleaning.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional pool deck cleaning in Jacksonville, FL for concrete, pavers, tile, coping, and walkways around pools.",
+          "url": "https://flpressurewashingjacksonville.com/pool-deck-cleaning.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/pool-deck-cleaning.html#service",
+          "name": "Pool Deck Cleaning Jacksonville, FL",
+          "serviceType": "Pool Deck Cleaning",
+          "description": "Professional pool deck cleaning in Jacksonville, FL for concrete, pavers, tile, coping, and walkways around pools.",
+          "url": "https://flpressurewashingjacksonville.com/pool-deck-cleaning.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/pool-deck-cleaning.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What pool deck materials can you clean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Suitable concrete, pavers, and tile pool decks. We check the material and condition first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can pool deck cleaning make the deck less slippery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning can remove algae and organic buildup that can make wet surfaces slippery. It does not change the texture of the deck material."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to drain the pool?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Pool deck cleaning is done around the pool. Keep the pool area clear of toys and furniture before we arrive."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should a pool deck be cleaned?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on use, shade, nearby trees, and visible buildup. Many pool decks need cleaning at least once a year."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily, based on access. Tell us how to reach the pool deck and where the water supply is."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will cleaning damage my pavers or joints?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We check the pavers and joints before cleaning and choose a method suited to the material and condition. High pressure is not used as the first answer on a pool deck, so sand is not washed out of the joints by default."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean the coping and walkways too?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Suitable pool coping and the walkways and seating areas around the pool can be cleaned together with the deck."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

@@ -572,20 +572,130 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Commercial pressure washing in Jacksonville, FL for storefronts, offices, restaurants, HOAs and property managers. Free estimates.",
-      "url": "https://flpressurewashingjacksonville.com/commercial-exterior-cleaning.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Commercial pressure washing in Jacksonville, FL for storefronts, offices, restaurants, HOAs and property managers. Free estimates.",
+          "url": "https://flpressurewashingjacksonville.com/commercial-exterior-cleaning.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/commercial-exterior-cleaning.html#service",
+          "name": "Commercial Pressure Washing Jacksonville, FL",
+          "serviceType": "Commercial Pressure Washing",
+          "description": "Commercial pressure washing in Jacksonville, FL for storefronts, offices, restaurants, HOAs and property managers. Free estimates.",
+          "url": "https://flpressurewashingjacksonville.com/commercial-exterior-cleaning.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/commercial-exterior-cleaning.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What businesses do you clean for?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Shops, offices, restaurants, and other business properties in Jacksonville and nearby communities."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you work outside business hours?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We work Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. Tell us your hours and we will plan around them where possible."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer regular cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Tell us how often you want cleaning when you request a quote, and we can plan a schedule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is pricing decided?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pricing depends on the size, condition, and type of surfaces. Request a quote for pricing based on your property."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be on site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It helps if someone is on site to arrange access and water supply. Tell us who to contact on the day."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I tell you when I request a quote?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The size of the area, the surfaces to be cleaned, your business hours, and who to contact on the day — that helps us give you a quote based on your property."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean grease near a restaurant entrance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Grease and food residue near restaurant entrances and service areas can be treated as part of commercial exterior cleaning. Results can vary based on the type, extent, and condition of the buildup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you clean storefronts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Storefront entrances, glass, signs and walkways can be cleaned. Tell us your business hours when you request a quote so we can plan around your customers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you clean for HOAs or property managers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. HOA common areas and managed properties can be cleaned on a schedule. Tell us which properties need cleaning and what the board or owner wants done when you request a quote."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

@@ -611,20 +611,146 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional driveway and concrete cleaning in Jacksonville, FL for driveways, walkways, patios and garage entrances.",
-      "url": "https://flpressurewashingjacksonville.com/driveway-concrete-cleaning.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional driveway and concrete cleaning in Jacksonville, FL for driveways, walkways, patios and garage entrances.",
+          "url": "https://flpressurewashingjacksonville.com/driveway-concrete-cleaning.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/driveway-concrete-cleaning.html#service",
+          "name": "Driveway & Concrete Cleaning Jacksonville, FL",
+          "serviceType": "Driveway & Concrete Cleaning",
+          "description": "Professional driveway and concrete cleaning in Jacksonville, FL for driveways, walkways, patios and garage entrances.",
+          "url": "https://flpressurewashingjacksonville.com/driveway-concrete-cleaning.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/driveway-concrete-cleaning.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How often should a driveway be pressure washed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There is no universal schedule. Weather exposure, vehicle traffic, moisture, shade, surrounding vegetation, and visible buildup can affect how often cleaning is needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can pressure washing remove oil stains?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pressure washing can address some oil and surface stains, but results vary based on the stain’s age, depth, type, and condition. Deep or older stains may not be completely removed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you remove algae and mildew from concrete?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Professional concrete cleaning can address visible algae and mildew on suitable surfaces. Results depend on the type and extent of the buildup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can pressure washing damage concrete?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Improper pressure or technique may damage or mark concrete surfaces. The cleaning approach should be adjusted according to surface condition."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean concrete patios and walkways?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, suitable concrete patios and walkways can be cleaned. The surface should be checked before selecting the right cleaning method."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will pressure washing remove every stain?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No cleaning method can guarantee removal of every stain. Results depend on the type, age, depth, and condition of the stain."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does driveway cleaning take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Time varies based on driveway size, surface condition, amount of buildup, stains, access, and cleaning method."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily, based on property and access arrangements. It is helpful to discuss access requirements and specific concerns before service begins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will driveway cleaning damage my lawn or plants?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning solutions can burn grass and plants if they sit on foliage or pool on the lawn — so we pre-wet plants, cover delicate ones, control runoff, and rinse during and after the job. Read how we protect your lawn and plants for the full routine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will you move my planters, bins and doormats — and put them back?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Planters, trash bins, doormats and other loose items are moved out of the way before cleaning and put back where they were when the job is done. Please move vehicles off the driveway before we arrive."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My HOA sent me a letter — how fast can you clean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tell us your HOA deadline when you request a quote, and we will tell you the earliest we can come out. Mention the deadline and which surfaces the letter names in your quote request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

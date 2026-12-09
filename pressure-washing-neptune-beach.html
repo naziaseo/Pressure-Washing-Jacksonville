@@ -547,20 +547,106 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Pressure washing in Neptune Beach, FL — house washing, paver sealing and roof cleaning for beach cottages and family homes, cleaned with care for salt air, sand and coastal humidity.",
-      "url": "https://flpressurewashingjacksonville.com/pressure-washing-neptune-beach.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Neptune Beach, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Pressure washing in Neptune Beach, FL — house washing, paver sealing and roof cleaning for beach cottages and family homes, cleaned with care for salt air, sand and coastal humidity.",
+          "url": "https://flpressurewashingjacksonville.com/pressure-washing-neptune-beach.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Neptune Beach, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/pressure-washing-neptune-beach.html#service",
+          "name": "Pressure Washing Neptune Beach, FL",
+          "serviceType": "Pressure Washing",
+          "description": "Pressure washing in Neptune Beach, FL — house washing, paver sealing & roof cleaning for beach cottages and family homes, cleaned with care for salt air, sand & humidity.",
+          "url": "https://flpressurewashingjacksonville.com/pressure-washing-neptune-beach.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Neptune Beach",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/pressure-washing-neptune-beach.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you wash homes in Neptune Beach?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We wash beach cottages, single-family homes, townhomes and rental properties across Neptune Beach — house washing, paver sealing and roof cleaning, with the method matched to each surface."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does salt air damage my home’s exterior?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Salt air leaves a dull film on siding, windows and trim, and over time that buildup can dull paint and glass. Regular washing removes the film before it settles in. We check the surface first and choose a gentle approach suited to coastal homes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean my windows after the house wash?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — and that is the best order. We wash the house first, then clean the windows, so spray from the house wash does not settle on glass that is already clean."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you clean roofs in Neptune Beach?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We clean roofs in Neptune Beach with low-pressure soft washing, which lifts black streaks and algae gently without harsh pressure on shingles. Shaded roofs pick up algae fast in the coastal humidity, so regular roof cleaning helps them look their best."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will pressure washing damage my plants or lawn?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning solutions can burn grass and plants if they sit on foliage or pool on the lawn — so we pre-wet plants, cover delicate ones, control runoff, and rinse during and after the job. Read how we protect your lawn and plants for the full routine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you seal pavers in Neptune Beach?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We clean and seal pavers on patios, walkways and pool decks here. Sand and dirt settle between pavers, so cleaning and sealing help them look neat and stay that way."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

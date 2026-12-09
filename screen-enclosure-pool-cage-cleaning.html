@@ -557,20 +557,130 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional lanai & pool cage cleaning in Jacksonville, FL for homes and businesses.",
-      "url": "https://flpressurewashingjacksonville.com/screen-enclosure-pool-cage-cleaning.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional lanai & pool cage cleaning in Jacksonville, FL for homes and businesses.",
+          "url": "https://flpressurewashingjacksonville.com/screen-enclosure-pool-cage-cleaning.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/screen-enclosure-pool-cage-cleaning.html#service",
+          "name": "Lanai & Pool Cage Cleaning Jacksonville, FL",
+          "serviceType": "Lanai & Pool Cage Cleaning",
+          "description": "Professional lanai & pool cage cleaning in Jacksonville, FL for homes and businesses.",
+          "url": "https://flpressurewashingjacksonville.com/screen-enclosure-pool-cage-cleaning.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/screen-enclosure-pool-cage-cleaning.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you use high pressure on screens?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Screens need a low-pressure approach. High pressure can damage screen material."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you repair screens?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. This is a cleaning service only. If we see a torn screen or damaged frame, we will tell you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean the roof of a pool cage?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We clean roof panels and beams we can reach safely. Tell us the height and access when you request a quote."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should a pool cage be cleaned?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on nearby trees, pollen, and visible buildup. Many enclosures need cleaning at least once a year."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily, based on access. Tell us how to reach the enclosure and where the water supply is."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will cleaning make my old screens look new?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning removes pollen, dust, algae, mildew and cobwebs from suitable screens. Older, sun-faded screens and deep weather stains may only improve, not look new."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean the screens from inside the cage?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Screen panels are cleaned from inside and outside as access allows. Tell us about doors and locks when you request a quote."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you clean lanais?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. A lanai is a screened enclosure — in Jacksonville it usually means the screen enclosure around a pool or patio. We clean the screens, frames and beams with a low-pressure approach, the same gentle method we use for pool cages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer lanai cleaning near me in Jacksonville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We clean lanais and pool cages for homes and businesses across Jacksonville, FL — including Riverside, San Marco, Southside, Mandarin and the Beaches. Tell us your neighbourhood and the size of the enclosure when you request a quote."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

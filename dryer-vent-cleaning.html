@@ -555,20 +555,114 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional dryer vent cleaning in Jacksonville, FL for homes and businesses.",
-      "url": "https://flpressurewashingjacksonville.com/dryer-vent-cleaning.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional dryer vent cleaning in Jacksonville, FL for homes and businesses.",
+          "url": "https://flpressurewashingjacksonville.com/dryer-vent-cleaning.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/dryer-vent-cleaning.html#service",
+          "name": "Dryer Vent Cleaning Jacksonville, FL",
+          "serviceType": "Dryer Vent Cleaning",
+          "description": "Professional dryer vent cleaning in Jacksonville, FL for homes and businesses.",
+          "url": "https://flpressurewashingjacksonville.com/dryer-vent-cleaning.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/dryer-vent-cleaning.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is included in dryer vent cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning the exterior vent cover, removing lint at the vent exit, and checking airflow."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you clean the full dryer duct inside the home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. This service covers the exterior vent only. If the inside duct is blocked, we will tell you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I know if my dryer vent needs cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clothes taking longer to dry, the dryer feeling very hot, or visible lint at the outside vent are common signs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should a dryer vent be cleaned?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on how often you use the dryer. Many homes benefit from cleaning at least once a year."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, it helps if you are home so we can run the dryer for the airflow check. Tell us when you request a quote."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if the duct inside my home is blocked?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We clean the exterior vent only. If we find the inside duct is blocked, we will tell you — you may need a specialist for the inside duct."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you fix a vent flap that is stuck?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We clean the vent cover and remove lint that stops the flap moving. If the flap or cover is broken, that is a repair, not cleaning — we will tell you what we see."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

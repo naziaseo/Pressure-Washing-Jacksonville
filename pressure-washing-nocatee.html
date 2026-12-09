@@ -548,20 +548,98 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Pressure washing in Nocatee, FL — house washing, driveway cleaning and paver sealing for Nocatee's HOA communities and new builds.",
-      "url": "https://flpressurewashingjacksonville.com/pressure-washing-nocatee.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Nocatee, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Pressure washing in Nocatee, FL — house washing, driveway cleaning and paver sealing for Nocatee's HOA communities and new builds.",
+          "url": "https://flpressurewashingjacksonville.com/pressure-washing-nocatee.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Nocatee, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/pressure-washing-nocatee.html#service",
+          "name": "Pressure Washing Nocatee, FL",
+          "serviceType": "Pressure Washing",
+          "description": "Pressure washing in Nocatee, FL — house washing, driveway cleaning and paver sealing for Nocatee's HOA communities and new builds.",
+          "url": "https://flpressurewashingjacksonville.com/pressure-washing-nocatee.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Nocatee",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/pressure-washing-nocatee.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you serve Nocatee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We serve Coastal Oaks, Cypress Trails, Greenleaf Village, The Crossing, Twenty Mile, Austin Park, Tidewater, Seabrook Village and other Nocatee neighbourhoods."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My HOA sent me a letter — how fast can you clean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tell us your HOA deadline when you request a quote, and we will tell you the earliest we can come out. Mention the deadline and which surfaces the letter names in your quote request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you seal pavers in Nocatee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We clean and seal paver driveways, patios and pool decks in Nocatee. Sealing helps new pavers hold their colour and keeps joint sand in place. See our paver cleaning and sealing page for how it works."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean my pool deck in Nocatee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Pool decks and lanais collect algae and mildew in Florida humidity. Our pool deck cleaning removes that buildup with a method suited to the surface — and we protect the plants around it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will pressure washing damage my plants or lawn?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning solutions can burn grass and plants if they sit on foliage or pool on the lawn — so we pre-wet plants, cover delicate ones, control runoff, and rinse during and after the job. Read how we protect your lawn and plants for the full routine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

@@ -546,20 +546,98 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Pressure washing in St. Augustine, FL for historic homes — house washing, driveways, roofs and pavers, cleaned with care for stucco, coquina and salt air.",
-      "url": "https://flpressurewashingjacksonville.com/pressure-washing-st-augustine.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "St. Augustine, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Pressure washing in St. Augustine, FL for historic homes — house washing, driveways, roofs and pavers, cleaned with care for stucco, coquina and salt air.",
+          "url": "https://flpressurewashingjacksonville.com/pressure-washing-st-augustine.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "St. Augustine, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/pressure-washing-st-augustine.html#service",
+          "name": "Pressure Washing St. Augustine, FL",
+          "serviceType": "Pressure Washing",
+          "description": "Pressure washing in St. Augustine, FL for historic homes — house washing, driveways, roofs & pavers, cleaned with care for stucco, coquina & salt air.",
+          "url": "https://flpressurewashingjacksonville.com/pressure-washing-st-augustine.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "St. Augustine",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/pressure-washing-st-augustine.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you clean homes in St. Augustine’s Historic District?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Historic District homes are cleaned with the gentlest approach — soft washing for older stucco, coquina and wood exteriors. Tell us your home is in the Historic District when you request a quote so we plan the gentlest method from the start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will pressure washing damage old stucco or coquina?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "High pressure can damage older stucco and coquina, which is why we do not use it on them. We check the surface first and use soft washing — lower pressure with a cleaning treatment — on older, softer materials."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does salt air affect my home’s exterior?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Salt air leaves a dull film on walls, windows and railings, and it speeds up staining on homes near the coast. Regular washing removes that residue and keeps the exterior looking fresh."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you clean roofs in St. Augustine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Older roofs in St. Augustine collect black streaks and algae in the coastal humidity. We clean roofs with soft washing, which removes the visible growth without the damage high pressure can cause to shingles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will pressure washing damage my plants or lawn?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cleaning solutions can burn grass and plants if they sit on foliage or pool on the lawn — so we pre-wet plants, cover delicate ones, control runoff, and rinse during and after the job. Read how we protect your lawn and plants for the full routine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">

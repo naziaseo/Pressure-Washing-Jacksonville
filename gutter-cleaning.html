@@ -574,20 +574,122 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "Jacksonville Pressure Wash",
-      "description": "Professional gutter cleaning in Jacksonville, FL for gutter channels, downspouts, and gutter faces.",
-      "url": "https://flpressurewashingjacksonville.com/gutter-cleaning.html",
-      "telephone": "+1-877-270-5905",
-      "email": "info@flpressurewashingjacksonville.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jacksonville",
-        "addressRegion": "FL",
-        "addressCountry": "US"
-      },
-      "openingHours": "Mo-Fr 09:00-16:00",
-      "areaServed": "Jacksonville, FL"
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://flpressurewashingjacksonville.com/#business",
+          "name": "Jacksonville Pressure Wash",
+          "description": "Professional gutter cleaning in Jacksonville, FL for gutter channels, downspouts, and gutter faces.",
+          "url": "https://flpressurewashingjacksonville.com/gutter-cleaning.html",
+          "telephone": "+18772705905",
+          "email": "info@flpressurewashingjacksonville.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jacksonville",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+          },
+          "openingHours": "Mo-Fr 09:00-16:00",
+          "areaServed": "Jacksonville, FL"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://flpressurewashingjacksonville.com/gutter-cleaning.html#service",
+          "name": "Gutter Cleaning Jacksonville, FL",
+          "serviceType": "Gutter Cleaning",
+          "description": "Professional gutter cleaning in Jacksonville, FL for gutter channels, downspouts, and gutter faces.",
+          "url": "https://flpressurewashingjacksonville.com/gutter-cleaning.html",
+          "provider": {
+            "@id": "https://flpressurewashingjacksonville.com/#business"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jacksonville",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Florida"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://flpressurewashingjacksonville.com/gutter-cleaning.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is included in gutter cleaning?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Removing debris from gutters, checking downspout flow, and cleaning the outside face of suitable gutters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you repair gutters?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. This is a cleaning service only. If we see damage, we will tell you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How often should gutters be cleaned?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on nearby trees, roof debris, and rain. In Jacksonville, homes under live oaks and pines — and homes that catch heavy summer storm rain — often need cleaning at least once or twice a year. If you see water spilling over the edge in rain, or plants growing in the gutter, it is time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you clean gutters on a two-story home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Gutters that can be reached safely can be cleaned. We check access and height before we start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What about black streaks on the outside of the gutters?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The outside face of suitable gutters can be cleaned. Fresh dirt and weather staining usually clean off; older, deeper marks may only fade — results vary with the type, extent and condition of the buildup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you check the downspouts as well?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Downspouts can block where they meet the gutter, so we check flow and clear suitable blockages at the outlet."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to be home?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily, based on access. Exterior gutter work can often be done when you are away, if access is arranged."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My HOA sent me a letter about my gutters — can you help?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Tell us the HOA deadline and what the letter names — overflowing gutters, black streaks, or plants growing in the gutters — when you request a quote, and we will tell you the earliest we can come out."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your working hours and guarantee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Working hours are Monday to Friday, 9:00 AM to 4:00 PM Eastern Time. 7-Day Satisfaction Check: if a spot remains within 7 days, we will re-clean that spot free."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 <footer class="site-footer">
