@@ -43,6 +43,11 @@
       .quote-step-actions{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 16px}
       .quote-step-actions .btn-secondary{background:#fff;color:#0d2f46;border:1px solid #0d2f46;box-shadow:none;backdrop-filter:none}
       @media(max-width:480px){.quote-step-actions{display:grid;grid-template-columns:1fr}.quote-step-actions .btn{width:100%}}
+      #quote-step-1 .quote-service-option{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin:0 0 10px;padding:12px 16px;border:1px solid #b8c5ce;border-radius:10px;background:#fff;color:var(--text);font-weight:600;cursor:pointer;transition:border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
+      #quote-step-1 .quote-service-option:hover{border-color:#0d2f46}
+      #quote-step-1 .quote-service-option input[type="checkbox"]{flex:0 0 20px;width:20px;height:20px;margin:0;accent-color:#c2042b}
+      #quote-step-1 .quote-service-option:has(input:checked){border-color:#c2042b;background:#fff1f3;box-shadow:0 0 0 1px rgba(194,4,43,.16)}
+      #quote-step-1 .quote-service-option:focus-within{outline:2px solid rgba(194,4,43,.45);outline-offset:2px}
     </style>
     <link rel="preload" href="styles.css?v=20261129-nav-v3" as="style" onload="this.onload=null;this.rel='stylesheet'" />
     <noscript><link rel="stylesheet" href="styles.css?v=20261129-nav-v3" /></noscript>
@@ -203,19 +208,19 @@
             <div class="quote-step" id="quote-step-1">
               <h3>Step 1 - Choose your service</h3>
               <p>Tick all services you need a quote for.</p>
-              <label><input type="checkbox" name="service" value="House Washing" /> House Washing</label><br />
-              <label><input type="checkbox" name="service" value="Driveway &amp; Concrete Cleaning" /> Driveway &amp; Concrete Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Sidewalk &amp; Patio Cleaning" /> Sidewalk &amp; Patio Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Roof &amp; Soft Washing" /> Roof &amp; Soft Washing</label><br />
-              <label><input type="checkbox" name="service" value="Fence &amp; Deck Cleaning" /> Fence &amp; Deck Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Paver Cleaning &amp; Sealing" /> Paver Cleaning &amp; Sealing</label><br />
-              <label><input type="checkbox" name="service" value="Window Cleaning" /> Window Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Gutter Cleaning" /> Gutter Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Pool Deck Cleaning" /> Pool Deck Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Screen Enclosure &amp; Pool Cage Cleaning" /> Screen Enclosure &amp; Pool Cage Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Dryer Vent Cleaning" /> Dryer Vent Cleaning</label><br />
-              <label><input type="checkbox" name="service" value="Rust &amp; Stain Removal" /> Rust &amp; Stain Removal</label><br />
-              <label><input type="checkbox" name="service" value="Commercial Exterior Cleaning" /> Commercial Exterior Cleaning</label><br />
+              <label class="quote-service-option"><input type="checkbox" name="service" value="House Washing" /> House Washing</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Driveway &amp; Concrete Cleaning" /> Driveway &amp; Concrete Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Sidewalk &amp; Patio Cleaning" /> Sidewalk &amp; Patio Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Roof &amp; Soft Washing" /> Roof &amp; Soft Washing</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Fence &amp; Deck Cleaning" /> Fence &amp; Deck Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Paver Cleaning &amp; Sealing" /> Paver Cleaning &amp; Sealing</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Window Cleaning" /> Window Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Gutter Cleaning" /> Gutter Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Pool Deck Cleaning" /> Pool Deck Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Screen Enclosure &amp; Pool Cage Cleaning" /> Screen Enclosure &amp; Pool Cage Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Dryer Vent Cleaning" /> Dryer Vent Cleaning</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Rust &amp; Stain Removal" /> Rust &amp; Stain Removal</label>
+              <label class="quote-service-option"><input type="checkbox" name="service" value="Commercial Exterior Cleaning" /> Commercial Exterior Cleaning</label>
               <p id="step1-error" hidden>Please choose at least one service.</p>
               <button type="button" class="btn btn-primary" data-next="2">Next: Property details →</button>
             </div>
