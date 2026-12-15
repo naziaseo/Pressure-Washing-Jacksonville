@@ -194,12 +194,11 @@
           <p>There is no payment in this form. Fill in the three steps and press Send — your request comes straight to us, and we reply Monday to Friday, 9:00 AM to 4:00 PM Eastern Time.</p>
           <p><strong>Photos:</strong> you can attach up to 3 photos of the area in the form (10 MB total). Photos help us give a clearer estimate.</p>
 
-          <form id="quote-form" action="https://formsubmit.co/info@flpressurewashingjacksonville.com" method="POST" enctype="multipart/form-data">
+          <form id="quote-form" action="https://formsubmit.co/info@flpressurewashingjacksonville.com" method="POST" enctype="multipart/form-data" novalidate>
             <input type="hidden" name="_subject" value="New Quote Request — Jacksonville Pressure Wash website" />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_next" value="https://flpressurewashingjacksonville.com/quote.html?sent=1" />
             <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_replyto" value="email" />
             <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
             <div class="quote-steps" aria-label="Quote steps">
               <span id="step-label-1"><strong>Step 1:</strong> Choose services</span> &nbsp;→&nbsp;
@@ -358,8 +357,9 @@
         }
 
         function phoneIsValid(value) {
-          var digits = value.replace(/\D/g, '');
-          return /^[0-9+\s\-()]+$/.test(value) && digits.length >= 7 && digits.length <= 15;
+          var phone = value.trim();
+          var digits = phone.replace(/\D/g, '');
+          return /^\+?[0-9\s\-()]+$/.test(phone) && digits.length >= 7 && digits.length <= 15;
         }
 
         var nameInput = form.querySelector('[name="name"]');
@@ -367,86 +367,36 @@
         var emailInput = form.querySelector('[name="email"]');
         var contactFields = [nameInput, phoneInput, emailInput];
         var fieldErrorIds = { name: 'name-error', phone: 'phone-error', email: 'email-error' };
-        var fieldLabels = {
-          name: 'Name',
-          phone: 'Phone number',
-          email: 'Email address',
-          property_type: 'Property type',
-          area: 'Service area',
-          address: 'Address',
-          details: 'Cleaning details',
-          contact_method: 'Contact method',
-          best_time: 'Best day or time'
-        };
-        var validationHasBeenShown = false;
-
-        function validationMessage(field) {
-          if (field.name === 'name') return field.value.trim() ? 'Please check your name.' : 'Please enter your name.';
-          if (field.name === 'phone') {
-            return field.value.trim()
-              ? 'Enter a phone number with 7 to 15 digits.'
-              : 'Please enter your phone number.';
-          }
-          if (field.name === 'email') return 'Enter a valid email address, or leave this optional field blank.';
-          return field.validationMessage || 'Please check ' + (fieldLabels[field.name] || 'this field') + '.';
-        }
-
-        function updateValidationErrors(firstInvalidField) {
-          var invalidFields = Array.from(form.querySelectorAll('input, select, textarea')).filter(function (field) {
-            return !field.validity.valid;
-          });
-          var summary = document.getElementById('step3-error');
-          var summaryList = document.getElementById('step3-error-list');
+        var summary = document.getElementById('step3-error');
+        var summaryList = document.getElementById('step3-error-list');
+        function clearSubmitErrors() {
+          summary.hidden = true;
           summaryList.textContent = '';
-
           contactFields.forEach(function (field) {
+            document.getElementById(fieldErrorIds[field.name]).hidden = true;
+            document.getElementById(fieldErrorIds[field.name]).textContent = '';
+            field.removeAttribute('aria-invalid');
+          });
+        }
+        function showSubmitError(field, message) {
+          summaryList.textContent = '';
+          var item = document.createElement('li');
+          item.textContent = message;
+          summaryList.appendChild(item);
+          summary.hidden = false;
+          if (field) {
             var error = document.getElementById(fieldErrorIds[field.name]);
-            var invalid = invalidFields.indexOf(field) !== -1;
-            error.textContent = invalid ? validationMessage(field) : '';
-            error.hidden = !invalid;
-            if (invalid) field.setAttribute('aria-invalid', 'true');
-            else field.removeAttribute('aria-invalid');
-          });
-
-          invalidFields.forEach(function (field) {
-            var item = document.createElement('li');
-            item.textContent = validationMessage(field);
-            summaryList.appendChild(item);
-          });
-          summary.hidden = invalidFields.length === 0;
-
-          if (firstInvalidField) {
-            validationHasBeenShown = true;
-            var step = firstInvalidField.closest('.quote-step');
+            error.textContent = message;
+            error.hidden = false;
+            field.setAttribute('aria-invalid', 'true');
+            var step = field.closest('.quote-step');
             if (step) showStep(parseInt(step.id.replace('quote-step-', ''), 10));
-            firstInvalidField.focus();
+            field.focus();
           }
         }
-
-        var validationUpdateScheduled = false;
-        var firstInvalidField = null;
-
-        form.querySelectorAll('input, select, textarea').forEach(function (field) {
-          field.addEventListener('invalid', function () {
-            if (!validationUpdateScheduled) {
-              validationUpdateScheduled = true;
-              firstInvalidField = field;
-              var step = field.closest('.quote-step');
-              if (step) showStep(parseInt(step.id.replace('quote-step-', ''), 10));
-              window.setTimeout(function () {
-                updateValidationErrors(firstInvalidField);
-                firstInvalidField = null;
-                validationUpdateScheduled = false;
-              }, 0);
-            }
-          });
-        });
 
         contactFields.forEach(function (field) {
-          field.addEventListener('input', function () {
-            field.setCustomValidity('');
-            if (validationHasBeenShown) updateValidationErrors();
-          });
+          field.addEventListener('input', clearSubmitErrors);
         });
 
         form.addEventListener('submit', function (e) {
@@ -461,20 +411,23 @@
             form.querySelector('input[name="service"]').focus();
             return;
           }
+          document.getElementById('step1-error').hidden = true;
 
-          if (!name || !phoneIsValid(phone)) {
+          if (!name) {
             e.preventDefault();
-            nameInput.setCustomValidity(!name ? 'Please enter your name.' : '');
-            phoneInput.setCustomValidity(!phoneIsValid(phone)
-              ? phone ? 'Enter a phone number with 7 to 15 digits.' : 'Please enter your phone number.'
-              : '');
-            var firstInvalid = !name ? nameInput : phoneInput;
-            updateValidationErrors(firstInvalid);
-            firstInvalid.reportValidity();
+            showSubmitError(nameInput, 'Please enter your name.');
             return;
           }
-          nameInput.setCustomValidity('');
-          phoneInput.setCustomValidity('');
+          if (!phoneIsValid(phone)) {
+            e.preventDefault();
+            showSubmitError(phoneInput, phone ? 'Enter a phone number with 7 to 15 digits, including + for international numbers.' : 'Please enter your phone number.');
+            return;
+          }
+          if (emailInput.value.trim() && emailInput.value.indexOf('@') === -1) {
+            e.preventDefault();
+            showSubmitError(emailInput, 'Enter an email address containing @, or leave this optional field blank.');
+            return;
+          }
 
           if (!photoSizeIsValid()) {
             e.preventDefault();
@@ -485,7 +438,7 @@
           }
           document.getElementById('photo-error').hidden = true;
           document.getElementById('step3-photo-error').hidden = true;
-          updateValidationErrors();
+          clearSubmitErrors();
         });
       })();
     </script>
