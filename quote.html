@@ -198,6 +198,8 @@
             <input type="hidden" name="_subject" value="New Quote Request — Jacksonville Pressure Wash website" />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_next" value="https://flpressurewashingjacksonville.com/quote.html?sent=1" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_replyto" value="email" />
             <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
             <div class="quote-steps" aria-label="Quote steps">
               <span id="step-label-1"><strong>Step 1:</strong> Choose services</span> &nbsp;→&nbsp;
@@ -261,7 +263,7 @@
                 <input class="quote-photo-input" id="photo-1" type="file" name="photo_1" accept="image/png,image/jpeg,image/webp" aria-describedby="photo-error" />
                 <input class="quote-photo-input" id="photo-2" type="file" name="photo_2" accept="image/png,image/jpeg,image/webp" aria-label="Photo 2 (optional)" aria-describedby="photo-error" />
                 <input class="quote-photo-input" id="photo-3" type="file" name="photo_3" accept="image/png,image/jpeg,image/webp" aria-label="Photo 3 (optional)" aria-describedby="photo-error" />
-                <p id="photo-error" class="quote-photo-error" role="alert" hidden>Photos are too large together — please keep them under 10 MB total.</p>
+                <p id="photo-error" class="quote-photo-error" role="alert" hidden>Please use smaller photos, total under 10 MB or remove one photo.</p>
               </div>
               <div class="quote-step-actions">
                 <button type="button" class="btn btn-secondary" data-back="1">← Back</button>
@@ -272,15 +274,15 @@
             <div class="quote-step" id="quote-step-3" hidden>
               <h3>Step 3 - How can we reach you?</h3>
               <label>Your name *
-                <input type="text" name="name" required placeholder="Full name" aria-describedby="step3-error name-error" />
+                <input type="text" name="name" required maxlength="100" autocomplete="name" placeholder="Full name" aria-describedby="step3-error name-error" />
                 <p id="name-error" class="quote-field-error" hidden></p>
               </label>
               <label>Phone *
-                <input type="tel" name="phone" required placeholder="Your phone number" aria-describedby="step3-error phone-error" />
+                <input type="tel" name="phone" required maxlength="30" autocomplete="tel" placeholder="Your phone number" aria-describedby="step3-error phone-error" />
                 <p id="phone-error" class="quote-field-error" hidden></p>
               </label>
               <label>Email
-                <input type="email" name="email" placeholder="you@example.com" aria-describedby="step3-error email-error" />
+                <input type="email" name="email" maxlength="254" autocomplete="email" placeholder="you@example.com" aria-describedby="step3-error email-error" />
                 <p id="email-error" class="quote-field-error" hidden></p>
               </label>
               <label>Best way to reach you
@@ -297,7 +299,7 @@
                 <p>Please fix the following before sending:</p>
                 <ul id="step3-error-list"></ul>
               </div>
-              <p id="step3-photo-error" class="quote-form-error" role="alert" hidden>Please use smaller photos — total under 10 MB — or remove one photo.</p>
+              <p id="step3-photo-error" class="quote-form-error" role="alert" hidden>Please use smaller photos, total under 10 MB or remove one photo.</p>
               <div class="quote-step-actions">
                 <button type="button" class="btn btn-secondary" data-back="2">← Back</button>
                 <button type="submit" class="btn btn-primary">Send Quote Request →</button>
@@ -334,6 +336,22 @@
         });
         form.querySelectorAll('[data-back]').forEach(function (btn) {
           btn.addEventListener('click', function () { showStep(parseInt(btn.getAttribute('data-back'), 10)); });
+        });
+        function photoTotalBytes() {
+          var total = 0;
+          form.querySelectorAll('input[type="file"]').forEach(function (input) {
+            Array.from(input.files).forEach(function (file) { total += file.size; });
+          });
+          return total;
+        }
+        function photoSizeIsValid() {
+          var valid = photoTotalBytes() <= 10 * 1024 * 1024;
+          document.getElementById('photo-error').hidden = valid;
+          document.getElementById('step3-photo-error').hidden = valid;
+          return valid;
+        }
+        form.querySelectorAll('input[type="file"]').forEach(function (input) {
+          input.addEventListener('change', photoSizeIsValid);
         });
         if (new URLSearchParams(window.location.search).get('sent') === '1') {
           document.getElementById('quote-sent').hidden = false;
@@ -458,14 +476,11 @@
           nameInput.setCustomValidity('');
           phoneInput.setCustomValidity('');
 
-          var totalPhotoBytes = 0;
-          form.querySelectorAll('input[type="file"]').forEach(function (input) {
-            Array.from(input.files).forEach(function (file) { totalPhotoBytes += file.size; });
-          });
-          if (totalPhotoBytes > 10 * 1024 * 1024) {
+          if (!photoSizeIsValid()) {
             e.preventDefault();
-            document.getElementById('photo-error').hidden = false;
-            document.getElementById('step3-photo-error').hidden = false;
+            showStep(2);
+            var firstPhoto = form.querySelector('input[type="file"]');
+            if (firstPhoto) firstPhoto.focus();
             return;
           }
           document.getElementById('photo-error').hidden = true;
