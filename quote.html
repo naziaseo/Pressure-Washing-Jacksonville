@@ -221,7 +221,7 @@
               <label class="quote-service-option"><input type="checkbox" name="service" value="Dryer Vent Cleaning" /> Dryer Vent Cleaning</label>
               <label class="quote-service-option"><input type="checkbox" name="service" value="Rust &amp; Stain Removal" /> Rust &amp; Stain Removal</label>
               <label class="quote-service-option"><input type="checkbox" name="service" value="Commercial Exterior Cleaning" /> Commercial Exterior Cleaning</label>
-              <p id="step1-error" hidden>Please choose at least one service.</p>
+              <p id="step1-error" role="alert" hidden>Please choose at least one service.</p>
               <button type="button" class="btn btn-primary" data-next="2">Next: Property details →</button>
             </div>
 
@@ -322,7 +322,11 @@
             var next = parseInt(btn.getAttribute('data-next'), 10);
             if (next === 2) {
               var chosen = form.querySelectorAll('input[name="service"]:checked');
-              if (!chosen.length) { document.getElementById('step1-error').hidden = false; return; }
+              if (!chosen.length) {
+                document.getElementById('step1-error').hidden = false;
+                form.querySelector('input[name="service"]').focus();
+                return;
+              }
               document.getElementById('step1-error').hidden = true;
             }
             showStep(next);
@@ -436,13 +440,16 @@
             e.preventDefault();
             showStep(1);
             document.getElementById('step1-error').hidden = false;
+            form.querySelector('input[name="service"]').focus();
             return;
           }
 
           if (!name || !phoneIsValid(phone)) {
             e.preventDefault();
-            nameInput.setCustomValidity(!name && nameInput.value ? 'Please enter your name.' : '');
-            phoneInput.setCustomValidity(!phoneIsValid(phone) && phone ? 'Enter a phone number with 7 to 15 digits.' : '');
+            nameInput.setCustomValidity(!name ? 'Please enter your name.' : '');
+            phoneInput.setCustomValidity(!phoneIsValid(phone)
+              ? phone ? 'Enter a phone number with 7 to 15 digits.' : 'Please enter your phone number.'
+              : '');
             var firstInvalid = !name ? nameInput : phoneInput;
             updateValidationErrors(firstInvalid);
             firstInvalid.reportValidity();
